@@ -3,7 +3,7 @@ Welcome to the sniper wiki!
 ## Sniper specific
 
 Download files.zip from google drive.  This file contains audio and doc files that can be uploaded into our app.
-**Important ** Donot unzip or place these audio, doc files into our project folder.
+**Important** Donot unzip or place these audio, doc files into our project folder.
 
 ## Install
 http://www.jhipster.tech/installation/
@@ -52,6 +52,37 @@ In the above yml, set mail config with smtp.gmail.com, 25, user@gmail.com , pass
 * Make sure you run the app with the "yarn start" before proceeding to jdl entities generation.  If not, u may run into “module not found” config errors.
 * Use jdl studio to create entity relationship  https://start.jhipster.tech/jdl-studio
 * Create entity related files from jdl file :
-* * jhipster import-jdl model.jdl
+  * jhipster import-jdl model.jdl
 
+## Other tips
+* In case of importing jdl file, u may face liquibase validation error.  Try the following
+  * mvn liquibase:clearCheckSums "-Dliquibase.clearCheckSums=true"
+  * mvn compile  liquibase:diff
+    * Diff somehow didnot create diffs of the db.  Instead it dumped all the create stmt
+    * I edited the changelog, commented create changesets, replaced with addColumn, dropColumn changesets
+  * In github discard any change to older xml liquibase files.  That might fix the checksum issue
+  * # drop all tables
+  * mvn liquibase:dropAll liquibase:update
+* Use this cmd to create module and router
+  * ng g m new-module --routing
+  * Add components, service and other artifacts in the new dir
+  * Export the components in the index.ts file
+  * Add SharedModule and Service to new-module.module.ts
+  * Add routes to the new-module-routing.module.ts
+  * Write ResolvePagingParams in routing module.  (see sample in generated entity)
+  * Add NewModule to ../entity.module.ts
+  * Update webapp\app\layouts\navbar\navbar.component.html
+* Log messages
+  * Place following in src/main/resources/application.properties
+    * logging.level.com.neemshade.sniper=DEBUG
+  * In the class, use this logger
+    * private final Logger log = LoggerFactory.getLogger(ExtTaskService.class);
+
+
+* Nav bar update
+  * src\main\webapp\app\layouts\navbar\navbar.component.html
+
+* Screen goes blank
+  * Check if [(ngModel)] is the culprit.   Add FormsModule
+  * https://stackoverflow.com/questions/45896324/ngmodel-leaves-blank-screen-when-called
 
