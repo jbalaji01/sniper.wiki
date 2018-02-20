@@ -25,7 +25,7 @@ Quick setup when using Angular
     * ROLE_EDITOR
     * ROLE_TRANSCRIPT
 
-## Already made the change and checked into github
+## Already made theses changes and checked into github
 * add roles in /sniper/src/main/java/com/neemshade/sniper/security/AuthoritiesConstants.java
 * Configure email 
 http://www.jhipster.tech/tips/011_tip_configuring_email_in_jhipster.html
@@ -57,6 +57,15 @@ In the above yml, set mail config with smtp.gmail.com, 25, user@gmail.com , pass
 * Use jdl studio to create entity relationship  https://start.jhipster.tech/jdl-studio
 * Create entity related files from jdl file :
   * jhipster import-jdl model.jdl
+* Use this cmd to create module and router
+  * ng g m new-module --routing
+  * Add components, service and other artifacts in the new dir
+  * Export the components in the index.ts file
+  * Add SharedModule and Service to new-module.module.ts
+  * Add routes to the new-module-routing.module.ts
+  * Write ResolvePagingParams in routing module.  (see sample in generated entity)
+  * Add NewModule to ../entity.module.ts
+  * Update webapp\app\layouts\navbar\navbar.component.html
 
 ## Other tips
 * In case of importing jdl file, u may face liquibase validation error.  Try the following
@@ -67,15 +76,7 @@ In the above yml, set mail config with smtp.gmail.com, 25, user@gmail.com , pass
   * In github discard any change to older xml liquibase files.  That might fix the checksum issue
   * drop all tables
   * mvn liquibase:dropAll liquibase:update
-* Use this cmd to create module and router
-  * ng g m new-module --routing
-  * Add components, service and other artifacts in the new dir
-  * Export the components in the index.ts file
-  * Add SharedModule and Service to new-module.module.ts
-  * Add routes to the new-module-routing.module.ts
-  * Write ResolvePagingParams in routing module.  (see sample in generated entity)
-  * Add NewModule to ../entity.module.ts
-  * Update webapp\app\layouts\navbar\navbar.component.html
+
 * Log messages
   * Place following in src/main/resources/application.properties
     * logging.level.com.neemshade.sniper=DEBUG
