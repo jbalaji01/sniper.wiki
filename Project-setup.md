@@ -3,6 +3,7 @@ Welcome to the sniper wiki!
 ## Sniper specific
 
 Download files.zip from google drive.  This file contains audio and doc files that can be uploaded into our app.
+
 **Important** Donot unzip or place these audio, doc files into our project folder.
 
 ## Install
@@ -18,11 +19,14 @@ Quick setup when using Angular
    And then “yarn start”
 
 ## Setup
-* Add roles into JHI_AUTHORITY table 
-
+* Add roles into JHI_AUTHORITY table.  These roles will vary in different projects
+  * Administration -> Database -> Add following roles to  JHI_AUTHORITY table
+    * ROLE_MANAGER
+    * ROLE_EDITOR
+    * ROLE_TRANSCRIPT
 
 ## Already made the change and checked into github
-* add roles in security/AuthoritiesConstants.java
+* add roles in /sniper/src/main/java/com/neemshade/sniper/security/AuthoritiesConstants.java
 * Configure email 
 http://www.jhipster.tech/tips/011_tip_configuring_email_in_jhipster.html
 
@@ -61,7 +65,7 @@ In the above yml, set mail config with smtp.gmail.com, 25, user@gmail.com , pass
     * Diff somehow didnot create diffs of the db.  Instead it dumped all the create stmt
     * I edited the changelog, commented create changesets, replaced with addColumn, dropColumn changesets
   * In github discard any change to older xml liquibase files.  That might fix the checksum issue
-  * # drop all tables
+  * drop all tables
   * mvn liquibase:dropAll liquibase:update
 * Use this cmd to create module and router
   * ng g m new-module --routing
