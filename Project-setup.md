@@ -18,7 +18,7 @@ Quick setup when using Angular
    And then “yarn start”
 
 ## Setup
-* Add roles into JHI_AUTHORITY table and 
+* Add roles into JHI_AUTHORITY table 
 
 
 ## Already made the change and checked into github
@@ -49,5 +49,9 @@ In the above yml, set mail config with smtp.gmail.com, 25, user@gmail.com , pass
 >            `starttls.enable: true`
 
 
+* Make sure you run the app with the "yarn start" before proceeding to jdl entities generation.  If not, u may run into “module not found” config errors.
+* Use jdl studio to create entity relationship  https://start.jhipster.tech/jdl-studio
+* Create entity related files from jdl file :
+* * jhipster import-jdl model.jdl
 
 
