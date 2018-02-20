@@ -25,16 +25,29 @@ Quick setup when using Angular
 * add roles in security/AuthoritiesConstants.java
 * Configure email 
 http://www.jhipster.tech/tips/011_tip_configuring_email_in_jhipster.html
+
 In resources/config/application*.yml the property jhipster.mail.base-url should be set to an URL that can be resolved by your end user.
+
 In the above yml, set mail config with smtp.gmail.com, 25, user@gmail.com , password.
-` mail:`
-         `host: smtp.gmail.com`
-         `port: 587`
-         `username: snipertranscribe@gmail.com`
-         `password: ***`
-         `protocol: smtp`
-         `properties.mail.smtp:`
-           `auth: true`
-           `starttls.enable: true`
+
+> ` mail:`
+
+>          `host: smtp.gmail.com`
+
+>          `port: 587`
+
+>          `username: snipertranscribe@gmail.com`
+
+>          `password: ***`
+
+>          `protocol: smtp`
+
+>          `properties.mail.smtp:`
+
+>            `auth: true`
+
+>            `starttls.enable: true`
+
+
 
 
