@@ -18,6 +18,10 @@ Quick setup when using Angular
    In another window, run “yarn install” (once per project)
    And then “yarn start”
 
+Latest version of github desktop
+https://www.filehorse.com/download-github-desktop/
+
+
 ## Setup
 * Add roles into JHI_AUTHORITY table.  These roles will vary in different projects
   * Administration -> Database -> Add following roles to  JHI_AUTHORITY table
