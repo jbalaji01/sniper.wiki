@@ -7,6 +7,9 @@
 ### TaskGroup detail
 * Date range of tasks
 * Upload files (add tasks)
+   * upload 20+ files
+* Download files of this taskGroup
+   * download bulk taskGroup
 
 ### Task list
 * merge
@@ -15,6 +18,8 @@
 
 ### Task
 * upload files
+   * upload 20+ files
 * download files
+   * download bulk task
 
 
