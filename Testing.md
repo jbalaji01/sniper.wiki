@@ -23,3 +23,9 @@
    * download bulk task
 
 
+## Bug reporting parameters
+* browser
+* page
+* description
+* steps to reproduce
+* Ctrl+Shift+I - any log or error
