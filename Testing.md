@@ -24,7 +24,7 @@
 
 
 ## Bug reporting parameters
-* browser
+* browser, version
 * page
 * description
 * steps to reproduce
