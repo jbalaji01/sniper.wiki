@@ -29,3 +29,4 @@
 * description
 * steps to reproduce
 * Ctrl+Shift+I - any log or error
+* if any file involved, what is the file ext, size?
